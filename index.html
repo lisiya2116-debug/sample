@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<name name="viewport"content="width=device-width,initial-scale=1.0">
+<title>event registration form</title>
+<style>
+body{
+font-family:arial,sans-serif;
+background-color:#eef2f3;
+padding:30px;
+}
+form{
+background:#ffffff;
+max=width:40px;
+margin:0 auto;
+padding:25px;
+border-radius:8px;
+box-shadow:0 4px 15px rgba(0,0,0,0.1);
+}
+h2{
+text-align:center;
+color:#333;
+margin-bottom:20px;
+}
+form group{
+margin-bottom:15px;
+}
+label{
+display:block;
+margin-bottom:5px;
+font-weight:bold;
+color:#555;
+}
+inpt[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="date"],
+select{
+width:100%;
+padding:10px;
+border:1px solid#ccc;
+border-radius:40px;
+box-sizing:border-box;
+}
+input[type="submit"]{
+width:100%;
+background-color:#28a745;
+color:white;
+padding:12px;
+border:none;
+border-radius:4px;
+font-size:16px;
+cursor:pointer;
+}
+input[type="submit"]:hover{
+background color:#218838;
+}
+</style>
+</head>
+<body>
+orm action="#"method="POST">
+<h2>event registration</h2>
+<!----text input---->
+<div class="form-group">
+<label for="full name">fullname:</label>
+<input type="text"id="fullname"="fullname"
+place holder="john doe"required>
+</div>
+<!--email input with HTML.5 validation-->
+<div class="form-group">
+<label for="useremail">emailaddress:</label>
+<input type="email"id="useremail"name="useremail"
+place holder="example@mail.com"required>
+</div>
+<!--password input-->
+<div class="form-group">
+<label for="password">"password"id="password"name="password"
+min length="6"required>
+</div>
+<!--data input-->
+<div class="form-group">
+<label for="dob">date of birth:</label>
+<input type="date"id="dob"name="dob"required>
+</div>
+<!--drop down selection-->
+<div class="form-group">
+<label for="ticket">ticket type:</label>
+<select id="ticket"name="ticket">
+<option value="standard">standard pass</option>
+<option value="vip">vip access</option>
+<option value="student">student discount</option>
+</select>
+</div>
+<!--submit button-->
+
+<input type="submit"value="register now">
+</form>
+</body>
+</html>
